@@ -1,5 +1,7 @@
 ### 🌍 Paolo Salvatori
 
+[![Microsoft MVP](assets/mvp-logo.png)](https://mvp.microsoft.com/en-US/MVP/profile/48ab5282-3cbe-4dc9-9ff8-0718f8cc28ac)
+
 ### 📫 Contacts
 
 :tiger:[GitHub](https://github.com/paolosalvatori/paolosalvatori) :cat:[LinkedIn](https://www.linkedin.com/in/paolo-salvatori/) :dog:[X](https://twitter.com/babosbird) :rabbit:[Tech Community](https://techcommunity.microsoft.com/t5/user/viewprofilepage/user-id/988334#profile) :wolf:[Credly](https://www.credly.com/users/paolo-salvatori.37a72df1) :hamster:[Medium](https://medium.com/@paolo.salvatori)
