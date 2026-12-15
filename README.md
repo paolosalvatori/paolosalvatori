@@ -1,6 +1,6 @@
 ### 🌍 Paolo Salvatori
 
-[![Microsoft MVP](assets/mvp-logo.png)](https://mvp.microsoft.com/en-US/MVP/profile/48ab5282-3cbe-4dc9-9ff8-0718f8cc28ac)
+[![Microsoft MVP](https://img.shields.io/badge/Microsoft-MVP-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://mvp.microsoft.com/en-US/MVP/profile/48ab5282-3cbe-4dc9-9ff8-0718f8cc28ac)
 
 ### 📫 Contacts
 
